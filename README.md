@@ -1,12 +1,12 @@
-# 🎉 Event RSVP – AWS Serverless Project
+# Event RSVP – AWS Serverless Project
 
 A full-stack event RSVP web app built on AWS. Users can browse upcoming events, view event details and live RSVP stats, and submit their RSVP — all backed by a serverless architecture.
 
-> Built as a hands-on AWS project by following a YouTube tutorial, then deployed and configured end-to-end on my own AWS account.
+> Built on my own as a hands-on AWS project, based on a rough idea I came across, then deployed and configured end-to-end on my own AWS account.
 
 ---
 
-## 🧱 Architecture
+## Architecture
 
 ```
 Frontend (S3 + CloudFront)
@@ -29,7 +29,7 @@ Frontend (S3 + CloudFront)
 
 ---
 
-## ✨ Features
+## Features
 
 - Browse a list of upcoming events
 - View individual event details
@@ -39,7 +39,7 @@ Frontend (S3 + CloudFront)
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 .
@@ -57,7 +57,7 @@ Frontend (S3 + CloudFront)
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend**: HTML, CSS, JavaScript
 - **Backend**: Node.js (AWS Lambda)
@@ -67,7 +67,7 @@ Frontend (S3 + CloudFront)
 
 ---
 
-## ⚙️ Setup & Deployment
+##  Setup & Deployment
 
 ### 1. Backend (Lambda)
 
@@ -116,7 +116,7 @@ After making changes and re-uploading to S3, invalidate the CloudFront cache so 
 
 ---
 
-## 📚 What I Learned
+##  What I Learned
 
 - Setting up a serverless API with API Gateway and Lambda
 - Connecting Lambda to both a relational (MySQL) and NoSQL (DynamoDB) database
@@ -125,13 +125,3 @@ After making changes and re-uploading to S3, invalidate the CloudFront cache so 
 - End-to-end deployment of a full-stack app entirely within AWS
 
 ---
-
-## 🙏 Credits
-
-This project was built by following an AWS full-stack tutorial on YouTube, then implemented and deployed on my own AWS account.
-
----
-
-## 📄 License
-
-Add a license of your choice (e.g., MIT) if you'd like others to reuse this code.
